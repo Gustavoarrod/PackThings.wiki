@@ -33,4 +33,5 @@ Desenvolver um aplicativo com facilidade de acesso tanto para o cliente quanto p
 As fronteiras que enfrentaremos para a realização do projeto são inúmeras, como problemas de logística, contratação de profissionais, conhecimento regional e cadastro de clientes. A logística deverá ser bem planejada para que o profissional esteja na mesma região do cliente e assim possa chegar o mais rápido possível para realizar o serviço, sendo assim será necessário profissionais de todas as regiões. A questão de contratação de profissionais estará relacionada ao perfil do contratado, necessita-se que ele seja confiável pois entrará na casa do cliente por isso uma boa triagem deverá ser realizada, e como a empresa funcionará também aos fins de semana, precisaremos encontrar profissionais para trabalhar em qualquer dia. O conhecimento regional será um dos maiores obstáculos, pois há uma grande necessidade de conhecer cada região, para que consigamos atender a maior área possível do Brasil com agilidade e serviços realizados. 
 
 ## Pitch
-
+![](https://github.com/Gustavoarrod/PackThings/blob/main/Pitch.png)
+Disponível para melhor visualização em: <br /> https://github.com/Gustavoarrod/PackThings/blob/main/Pitch.png
