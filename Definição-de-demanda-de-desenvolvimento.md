@@ -1,5 +1,3 @@
-# Bem-vindo ao PackThings!
-
 ## Produto
 Nosso projeto tem foco em aplicativo mobile para a manutenção e consertos residenciais a qualquer hora.
 
