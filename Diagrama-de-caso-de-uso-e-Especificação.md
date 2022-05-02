@@ -12,7 +12,7 @@ Disponível para melhor visualização em: <br /> https://github.com/Gustavoarro
 |Identificador	      |  BO002              |
 |Nome	              |  Manutenção         |
 |Ator	              |  Técnico            |
-|Sumário	      | Confirma a disponibilidade para realizar o atendimento, vai até o endereço do cliente, faz a avaliação com relatório da manutenção a ser feita, realiza o serviço e recebe o pagamento|
+|Sumário	      | Confirma a disponibilidade para realizar o atendimento, recebe o pagamento, vai até o endereço do cliente, faz a avaliação com relatório da manutenção a ser feita e realiza o serviço|
 |Complexidade	      |  Alta
 |Pré-condições	      | Confirmação do agendamento pelo cliente
 |Pós-condições	      | Autorização do cliente
