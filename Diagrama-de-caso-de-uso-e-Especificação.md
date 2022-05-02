@@ -28,7 +28,7 @@ Disponível para melhor visualização em: <br /> https://github.com/Gustavoarro
 ## Fluxo Principal
 | Ações do Ator  |  Ações do Sistema  |
 | ------------------- | ------------------- |
-|  1. cliente realiza login <br /> 2. cliente define serviço e data <br /> 3. cliente especifica seu pedido <br /> 4. cliente realiza pagamento | 5. plataforma confirma pagamento do cliente <br /> 6. plataforma filtra melhor técnico pro serviço <br /> 7. plataforma seleciona o técnico <br /> 8. plataforma cria pedido em andamento| 
-|  9. plataforma envia pagamento para o técnico| 10. técnico realiza serviço |
-| 11. cliente realiza avaliação do técnico e do serviço                   |  12. plataforma encerra pedido       |
+|                     | 1. plataforma seleciona o técnico | 
+|  2. técnico realiza serviço | 3. plataforma envia pagamento para o técnico |
+
 
