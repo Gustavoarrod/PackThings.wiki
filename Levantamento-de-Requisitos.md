@@ -1,7 +1,7 @@
 | Número              |  Descrição          | Classificação       |  Dependências       | Esforço             |  Relevância         | Risco               |
 | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- | ------------------- |
 | 1 | O aplicativo deve sincronizar <br /> automaticamente o cliente <br /> com o técnico para <br /> comunicação entre ambos | RFN | 5 | Médio | Alta | Médio |
-| 2 | O aplicativo deve oferecer <br /> uma descrição da especialidade <br /> de cada técnico | RF | Nenhuma | Baixo | Alta | Médio |
+| 2 | O site deve fornecer <br /> uma descrição de cada técnico | RF | Nenhuma | Baixo | Alta | Médio |
 | 3 | O aplicativo deve ter um <br /> sistema de avaliações publicas, <br /> do cliente e do técnico | RF | Nenhuma | Médio | Médio | Médio |
 | 4 | O aplicativo deve informar <br /> o cliente sobre o status <br /> da manutenção que está <br /> sendo feita pelo técnico | RF | 5 | Baixo | Baixa | Baixo |
 | 5 | O cliente e técnico só <br /> podem usar o aplicativo após <br /> realizar login com autenticação | RF | Nenhuma | Baixo | Médio | Médio |
